@@ -1,5 +1,5 @@
 Welcome to the telSnapshot wiki!
 
-The home:
+The home
 
-![](https://www.behance.net/honoriohenrique/workinprogress/1527387)
+![home](https://www.behance.net/honoriohenrique/workinprogress/1527387)
